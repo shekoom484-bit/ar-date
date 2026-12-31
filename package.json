@@ -1,0 +1,30 @@
+{
+  "name": "ar-date",
+  "version": "0.1.0",
+  "description": "قراءة التواريخ المكتوبة بالعربي: ١٢ مارس ٢٠٢٦، بكرة، بعد ٣ أيام، الخميس الجاي — Arabic date parser, zero dependencies.",
+  "type": "module",
+  "license": "MIT",
+  "keywords": ["arabic", "date", "parser", "تاريخ", "عربي", "relative-date", "egyptian", "nlp"],
+  "engines": { "node": ">=18" },
+  "main": "./dist/index.js",
+  "types": "./dist/index.d.ts",
+  "exports": { ".": { "types": "./dist/index.d.ts", "import": "./dist/index.js" } },
+  "files": ["dist", "README.md", "LICENSE"],
+  "publishConfig": { "access": "public" },
+  "repository": { "type": "git", "url": "git+https://github.com/shekoom484-bit/ar-date.git" },
+  "homepage": "https://shekoom484-bit.github.io/ar-date/",
+  "bugs": { "url": "https://github.com/shekoom484-bit/ar-date/issues" },
+  "scripts": {
+    "build": "tsc -p tsconfig.build.json",
+    "typecheck": "tsc --noEmit",
+    "test": "vitest run",
+    "demo": "node scripts/build-demo.mjs",
+    "prepublishOnly": "npm run build"
+  },
+  "devDependencies": {
+    "esbuild": "^0.24.2",
+    "typescript": "^5.7.2",
+    "vitest": "^3.0.0",
+    "@types/node": "^22.10.2"
+  }
+}
