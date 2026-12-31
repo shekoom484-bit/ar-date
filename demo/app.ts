@@ -46,10 +46,10 @@ function render(): void {
   const facts = document.createElement('div');
   facts.className = 'facts';
   const bits: string[] = [
-    longDate(parsed.year, parsed.month, parsed.day),
-    `النوع: ${KIND_AR[parsed.kind]}`,
-    `الدقة: ${parsed.precision === 'month' ? 'شهر' : 'يوم'}`,
-    `المقروء من النص: ${parsed.matched}`,
+    `<b>اليوم:</b> <bdi>${longDate(parsed.year, parsed.month, parsed.day)}</bdi>`,
+    `<b>النوع:</b> ${KIND_AR[parsed.kind]}`,
+    `<b>الدقة:</b> ${parsed.precision === 'month' ? 'شهر' : 'يوم'}`,
+    `<b>المقروء من النص:</b> <bdi>${parsed.matched}</bdi>`,
   ];
   facts.innerHTML = bits.map((t) => `<span>${t}</span>`).join('');
   box.append(big, facts);

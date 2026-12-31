@@ -4,6 +4,10 @@
 
 **جرّبها في المتصفح:** https://shekoom484-bit.github.io/ar-date/
 
+![الأداة](docs/screenshots/tool.png)
+
+الهاتف: <img src="docs/screenshots/tool-phone.png" alt="الأداة على الهاتف" width="300">
+
 ```bash
 npm install ar-date
 ```
