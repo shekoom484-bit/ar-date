@@ -1,5 +1,8 @@
 # ar-date — اقرأ التاريخ من النص العربي
 
+[![CI](https://github.com/shekoom484-bit/ar-date/actions/workflows/ci.yml/badge.svg)](https://github.com/shekoom484-bit/ar-date/actions/workflows/ci.yml)
+[![npm](https://img.shields.io/npm/v/ar-date.svg)](https://www.npmjs.com/package/ar-date)
+
 **English summary:** Parse dates written in Arabic — `١٢ مارس ٢٠٢٦`, `بكرة`, `بعد ٣ أيام`, `الخميس الجاي`, `12/3/26` — into a real date. Handles Egyptian/Gulf, Levantine and Maghreb month names, Arabic-Indic digits, diacritics and tatweel, and returns the exact slice of text it understood plus its position. Zero dependencies, ESM, Node 18+ and the browser. 27 tests. Times of day and Arabic number words are **not** supported; both limits are spelled out below.
 
 **جرّبها في المتصفح:** https://shekoom484-bit.github.io/ar-date/
